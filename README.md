@@ -26,4 +26,4 @@ Des outils que j'utilise, et qui peuvent te servir aussi.
 
 ### Côté pratique
 
-[![TryHackMe 0xGrane](https://img.shields.io/badge/TryHackMe-0xGrane-1e2124?style=for-the-badge&logo=tryhackme&logoColor=d4d7db&labelColor=2b5945)](https://tryhackme.com/p/0xGrane)
+[![TryHackMe RegoLiTT](https://img.shields.io/badge/TryHackMe-RegoLiTT-1e2124?style=for-the-badge&logo=tryhackme&logoColor=d4d7db&labelColor=2b5945)](https://tryhackme.com/p/RegoLiTT)
