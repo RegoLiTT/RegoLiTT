@@ -2,9 +2,9 @@
 
 ### Qui je suis
 
-Administrateur systèmes et réseaux en formation (RNCP niveau 6 : systèmes, réseaux et cybersécurité).
-Mon terrain, c'est le **réseau**, du câble jusqu'au **cloud**.
-Je pratique la **cybersécurité** des deux côtés : attaquer pour mieux défendre.
+- Administrateur systèmes et réseaux en formation (RNCP niveau 6 : systèmes, réseaux et cybersécurité).
+- Mon terrain, c'est le **réseau**, du câble jusqu'au **cloud**.
+- Je pratique la **cybersécurité** des deux côtés : attaquer pour mieux défendre.
 
 <!-- Mes projets : masqué tant qu'aucun projet n'est à montrer. Pour l'afficher, enlever ces marques de commentaire.
 ### Mes projets
