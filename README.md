@@ -1,29 +1,26 @@
-<img src="banniere/banniere.png" alt="RegoLiTT — Réseau, Cloud, Cybersécurité. Administrateur systèmes et réseaux, en formation." width="100%">
+<img src="banniere/banner.png" alt="RegoLiTT — Network, Cloud, Cybersecurity. Network student." width="100%">
 
-### Qui je suis
+### About
 
-- Administrateur systèmes et réseaux en formation (RNCP niveau 6 : systèmes, réseaux et cybersécurité).
-- Mon terrain, c'est le **réseau**, du câble jusqu'au **cloud**.
-- Je pratique la **cybersécurité** des deux côtés : attaquer pour mieux défendre.
+- Network student.
+- Interested in **network**, **cloud** and **cybersecurity**.
 
-<!-- Mes projets : masqué tant qu'aucun projet n'est à montrer. Pour l'afficher, enlever ces marques de commentaire.
-### Mes projets
+<!-- My projects: hidden until there is something to show. Remove these comment marks to display it.
+### My projects
 
-Ce que je construis seul, de A à Z.
-
-| Projet | Ce que c'est |
+| Project | What it is |
 |---|---|
-| [NOM DU PROJET](https://github.com/RegoLiTT) | [Une phrase : ex. une infrastructure réseau refaite de zéro] |
+| [PROJECT NAME](https://github.com/RegoLiTT) | [One line, e.g. a network infrastructure built from scratch] |
 -->
 
-### Boîte à outils
+### Toolbox
 
-Des outils que j'utilise, et qui peuvent te servir aussi.
+Tools I use, which might help you too.
 
-| Outil | Ce qu'il fait |
+| Tool | What it does |
 |---|---|
-| [look-my](https://github.com/RegoLiTT/look-my) | Vérifie en local si ton adresse email apparaît dans une fuite de données connue. Sans télémétrie, Windows et Linux. |
+| [look-my](https://github.com/RegoLiTT/look-my) | Checks locally whether your email appears in known data breaches. No telemetry, Windows and Linux. |
 
-### Côté pratique
+### Practice
 
 [![TryHackMe RegoLiTT](https://img.shields.io/badge/TryHackMe-RegoLiTT-1e2124?style=for-the-badge&logo=tryhackme&logoColor=d4d7db&labelColor=2b5945)](https://tryhackme.com/p/RegoLiTT)
