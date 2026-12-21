@@ -3,25 +3,118 @@
 <head>
 <meta charset="utf-8">
 <title>RegoLiTT banner</title>
-<!-- Source de banniere.png : ouvrir ce fichier puis lancer la commande du README du dossier banniere -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<!-- Source of banner.png, in the portfolio's style (G:\Projets\Portfolio). portfolio.png = top of the portfolio, 1280 × 800.
+     Photo: chrome --headless=new --user-data-dir=<temp> --force-device-scale-factor=2 --window-size=1280,320
+            --default-background-color=00000000 --hide-scrollbars --screenshot=banner.png file:///.../banniere.html -->
 <style>
-  html, body { margin: 0; background: #1e2124; }
-  .b { width: 1280px; height: 320px; box-sizing: border-box; padding: 40px 60px;
-       display: flex; flex-direction: column; justify-content: space-between;
-       background: #1e2124; font-family: 'Inter', sans-serif; overflow: hidden; }
-  .idx { display: flex; gap: 44px; font-size: 17px; color: #9aa0a6; letter-spacing: .5px; }
-  .idx span b { font-weight: 400; color: #6b7177; margin-right: 10px; }
-  .nom { font-size: 150px; font-weight: 300; color: #d4d7db; letter-spacing: -5px; line-height: .9; margin-left: -6px; }
-  .metier { display: flex; align-items: center; gap: 12px; font-size: 18px; color: #9aa0a6; }
-  .point { width: 9px; height: 9px; border-radius: 50%; background: #5fae8a; }
+  @font-face { font-family: "VT323"; src: url("fonts/vt323-latin.woff2") format("woff2"); } /* SIL OFL: fonts/OFL.txt */
+  :root {
+    --bg: #0b0b0b; --fg: #e6e6e6; --dim: #7a7a7a; --line: #2a2a2a;
+    --w-face: #c0c0c0; --w-light: #fff; --w-shadow: #808080; --w-dark: #0a0a0a; --w-title: #000080; --w-title-2: #1084d0;
+    --mono: "VT323", monospace; --ui: Tahoma, "MS Sans Serif", Verdana, sans-serif;
+  }
+  html, body { margin: 0; background: transparent; }
+  .b {
+    position: relative; width: 1280px; height: 320px; overflow: hidden;
+    background: var(--bg); color: var(--fg); font: 22px/1.35 var(--mono);
+    border-radius: 22px; /* rounded CRT glass; outside stays transparent */
+  }
+
+  /* Top bar and ticker, as on the portfolio */
+  .bar {
+    display: flex; justify-content: space-between; align-items: center;
+    height: 34px; padding: 0 48px; border-bottom: 1px solid var(--line);
+    font-size: 19px; letter-spacing: 1px;
+  }
+  .bar .dim { color: var(--dim); }
+  .live { color: var(--fg); }
+  .live::before { content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 7px 1px 6px; border-radius: 50%; background: var(--fg); }
+  .ticker {
+    height: 24px; padding-left: 48px; overflow: hidden; border-bottom: 1px solid var(--line);
+    color: var(--dim); font-size: 17px; line-height: 24px; white-space: nowrap;
+  }
+
+  /* Left: who */
+  .who { position: absolute; left: 48px; top: 74px; }
+  .who p { margin: 0; }
+  .prompt { color: var(--dim); font-size: 21px; }
+  .name { margin: 0 0 0 -4px; font: 400 128px/.86 var(--mono); }
+  .tag { margin-top: 12px !important; font-size: 27px; letter-spacing: 1.5px; }
+  .tag span { color: var(--dim); margin: 0 6px; }
+  .url { margin-top: 10px !important; font-size: 22px; }
+  .url b { font-weight: 400; color: var(--fg); }
+  .cursor { display: inline-block; width: 11px; height: 20px; margin-left: 4px; vertical-align: -3px; background: var(--fg); }
+
+  /* Right: the portfolio, open in a Windows 98 browser window */
+  .win {
+    position: absolute; left: 676px; top: 76px; width: 556px;
+    background: var(--w-face); color: #000; font: 11px/1.2 var(--ui);
+    border: 2px solid; border-color: var(--w-light) var(--w-dark) var(--w-dark) var(--w-light);
+    box-shadow: inset -1px -1px 0 var(--w-shadow), inset 1px 1px 0 #dfdfdf;
+    padding: 3px;
+  }
+  .win-title {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 2px 2px 2px 5px; background: linear-gradient(90deg, var(--w-title), var(--w-title-2));
+    color: #fff; font-weight: 700;
+  }
+  .win-btns { display: flex; gap: 2px; }
+  .win-btns i {
+    width: 16px; height: 14px; display: grid; place-items: center;
+    background: var(--w-face); color: #000; font: 700 10px/1 var(--ui); font-style: normal;
+    border: 1px solid; border-color: var(--w-light) var(--w-dark) var(--w-dark) var(--w-light);
+    box-shadow: inset -1px -1px 0 var(--w-shadow);
+  }
+  .win-btns i:last-child { margin-left: 2px; }
+  .addr { display: flex; align-items: center; gap: 6px; padding: 4px 2px; }
+  .addr-field {
+    flex: 1; padding: 2px 4px; background: #fff;
+    border: 2px solid; border-color: var(--w-shadow) var(--w-light) var(--w-light) var(--w-shadow);
+  }
+  .go {
+    padding: 1px 8px;
+    border: 1px solid; border-color: var(--w-light) var(--w-dark) var(--w-dark) var(--w-light);
+    box-shadow: inset -1px -1px 0 var(--w-shadow);
+  }
+  .win-body {
+    height: 136px; background: #000; overflow: hidden;
+    border: 2px solid; border-color: var(--w-shadow) var(--w-light) var(--w-light) var(--w-shadow);
+  }
+  .win-body img { display: block; width: 100%; } /* 1280-wide shot shown from its top */
+  .win-status { display: flex; gap: 2px; margin-top: 3px; }
+  .win-status span { flex: 1; padding: 1px 5px; border: 1px solid; border-color: var(--w-shadow) var(--w-light) var(--w-light) var(--w-shadow); }
+  .win-status span:last-child { flex: 0 0 30%; }
+
+  /* CRT glass over everything: scanlines + vignette, like the portfolio */
+  .crt {
+    position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+    background:
+      repeating-linear-gradient(to bottom, rgba(255,255,255,.035) 0 1px, transparent 1px 3px),
+      radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,.5) 100%);
+    box-shadow: inset 0 0 60px rgba(0,0,0,.45);
+  }
 </style>
 </head>
 <body>
 <div class="b">
-  <div class="idx"><span><b>/0.1</b>Network</span><span><b>/0.2</b>Cloud</span><span><b>/0.3</b>Cybersecurity</span></div>
-  <div class="nom">RegoLiTT</div>
-  <div class="metier"><span class="point"></span>Network student</div>
+  <div class="bar"><span>REGOLITT/OS 2026</span><span class="dim">SYS <span class="live">ONLINE</span></span></div>
+  <div class="ticker">trust nothing, verify everything — packets in, packets out — default deny — trust nothing, verify everything — packets in, packets out — default deny — trust nothing, verify everything —</div>
+
+  <div class="who">
+    <p class="prompt">&gt; whoami</p>
+    <p class="name">RegoLiTT</p>
+    <p class="tag">NETWORK<span>/</span>CYBERSECURITY</p>
+    <p class="url"><span class="prompt">&gt; open</span> <b>regolitt.github.io</b><span class="cursor"></span></p>
+  </div>
+
+  <div class="win">
+    <div class="win-title"><span>portfolio.htm — Browser</span><span class="win-btns"><i>_</i><i>□</i><i>×</i></span></div>
+    <div class="addr"><span><u>A</u>ddress</span><span class="addr-field">https://regolitt.github.io/</span><span class="go">Go</span></div>
+    <div class="win-body"><img src="portfolio.png" alt=""></div>
+    <div class="win-status"><span>Done</span><span>Internet</span></div>
+  </div>
+
+  <div class="crt"></div>
 </div>
 </body>
 </html>
